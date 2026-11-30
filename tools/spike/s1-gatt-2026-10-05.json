@@ -1,0 +1,196 @@
+{
+ "device": "F8:64:65:19:13:F0",
+ "services": [
+  "00001800-0000-1000-8000-00805f9b34fb",
+  "00001801-0000-1000-8000-00805f9b34fb",
+  "910772a8-a5e7-49a7-bc6d-701e9a783a5c"
+ ],
+ "characteristics": [
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service0001/char0002",
+   "uuid": "00002a05-0000-1000-8000-00805f9b34fb",
+   "service": "00001801-0000-1000-8000-00805f9b34fb",
+   "flags": [
+    "indicate"
+   ],
+   "value_handle": 3
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service0005/char0006",
+   "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+   "service": "00001800-0000-1000-8000-00805f9b34fb",
+   "flags": [
+    "read"
+   ],
+   "value_handle": 7
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service0005/char0008",
+   "uuid": "00002a01-0000-1000-8000-00805f9b34fb",
+   "service": "00001800-0000-1000-8000-00805f9b34fb",
+   "flags": [
+    "read"
+   ],
+   "value_handle": 9
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service0005/char000a",
+   "uuid": "00002a04-0000-1000-8000-00805f9b34fb",
+   "service": "00001800-0000-1000-8000-00805f9b34fb",
+   "flags": [
+    "read"
+   ],
+   "value_handle": 11
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char000d",
+   "uuid": "1877e8fa-abed-437c-8ae5-f4ec89daa1c2",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 14
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0010",
+   "uuid": "c7a9a65b-1e5b-4387-9c0d-d3f1f7e2e254",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read"
+   ],
+   "value_handle": 17
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0012",
+   "uuid": "7e29a154-3eae-4ba8-90c3-d0763d57baf5",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 19
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0015",
+   "uuid": "511232d6-594e-4f90-8c57-c67b28505c6c",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 22
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0018",
+   "uuid": "dca82f2c-9406-11ec-b909-0242ac120002",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 25
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char001b",
+   "uuid": "9596bdb9-c194-4aa2-b226-2e10b8d901dc",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 28
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char001e",
+   "uuid": "c6537d1c-e23b-48b6-8fa6-b0e544561810",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 31
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0021",
+   "uuid": "0f5639f7-3c4e-47d0-9496-0672c89ea48a",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read",
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 34
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0024",
+   "uuid": "6ffdca46-d6a8-4fb2-8fd9-c6330f1939e3",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read",
+    "notify"
+   ],
+   "value_handle": 37
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0027",
+   "uuid": "a2b179f8-944e-436f-a246-c66caaf7061f",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read",
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 40
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char002a",
+   "uuid": "54e53c60-367a-4783-a5c1-b1770c54142b",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read",
+    "write-without-response",
+    "write",
+    "notify"
+   ],
+   "value_handle": 43
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char002d",
+   "uuid": "d8a89692-cae8-4b74-96e3-0b99d3637793",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write"
+   ],
+   "value_handle": 46
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0030",
+   "uuid": "153c9432-7c83-4b88-9252-7588229d5473",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "read"
+   ],
+   "value_handle": 49
+  },
+  {
+   "path": "/org/bluez/hci0/dev_F8_64_65_19_13_F0/service000c/char0033",
+   "uuid": "59cff486-ffad-421c-8fc2-b1b246171751",
+   "service": "910772a8-a5e7-49a7-bc6d-701e9a783a5c",
+   "flags": [
+    "write-without-response",
+    "write"
+   ],
+   "value_handle": 52
+  }
+ ]
+}

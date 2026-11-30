@@ -1,0 +1,10 @@
+23:18:33 program started
+23:18:38 step 1/8 (109.4 F): setpoint 43.0 C confirmed, cooking, water 40.34 C
+23:21:38 step 2/8 (113.9 F): setpoint 45.5 C confirmed, cooking, water 42.55 C
+23:24:38 step 3/8 (118.4 F): setpoint 48.0 C confirmed, cooking, water 45.6 C
+23:27:39 step 4/8 (122.9 F): setpoint 50.5 C confirmed, cooking, water 48.08 C
+23:30:42 step 5/8 (127.4 F): setpoint 53.0 C confirmed, cooking, water 50.52 C
+23:33:43 step 6/8 (131.9 F): setpoint 55.5 C confirmed, cooking, water 53.1 C
+23:36:41 step 7/8 (136.4 F): setpoint 58.0 C confirmed, cooking, water 55.58 C
+23:39:43 step 8/8 hold (140.0 F): setpoint 60.0 C confirmed, cooking, water 58.1 C
+23:39:43 ramp complete; holding 60.0 C (140 F) with no timer until stopped

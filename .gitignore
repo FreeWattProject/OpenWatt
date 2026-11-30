@@ -1,0 +1,24 @@
+.gradle/
+build/
+.kotlin/
+local.properties
+.idea/
+*.iml
+/captures/
+*.apk
+*.keystore
+out/
+__pycache__/
+
+# Owner photos
+Steak 1 Doneness.jpg
+
+# Never publish: Anova's app, phone bug reports, personal files, scratch
+*.xapk
+*.zip
+*.tmp
+*.jpg
+Ribeye_Grassfed 1
+fB.txt
+fS.txt
+hyper-optimization-analysis-prompt.md

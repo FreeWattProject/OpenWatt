@@ -1,0 +1,7 @@
+18:18:11 food in; program started
+18:18:17 stage 1 Turbo (108 F): setpoint 42.4 confirmed
+19:03:22 stage 1 hold (103 F): setpoint 39.4 confirmed
+19:37:22 stage 2 Turbo (125 F): setpoint 51.9 confirmed
+20:07:20 stage 2 hold (120 F): setpoint 48.9 confirmed
+20:39:18 stage 3 Turbo (58.1 C): setpoint 58.1 confirmed
+20:39:18 program complete; safe-to-eat call at food-in + 4:49 (23:07:11)

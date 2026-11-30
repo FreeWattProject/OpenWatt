@@ -1,0 +1,29 @@
+clock set to 2026-10-05T20:14:02Z
+       2s  water=21.68  state=idle  setpoint=40  timer={'mode': 'idle', 'initial': 0}
+       7s  water=21.68  state=idle  setpoint=40  timer={'mode': 'idle', 'initial': 0}
+      11s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      15s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      20s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      24s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      29s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      33s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      38s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      42s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      46s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      51s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      55s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      60s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      64s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      68s  water=21.72  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      71s  water=21.75  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      75s  water=21.75  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      79s  water=21.75  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      82s  water=21.85  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      86s  water=21.95  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      90s  water=21.95  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      94s  water=22.05  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+      98s  water=22.16  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+     102s  water=22.25  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+     106s  water=22.35  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+
+wrote runs/s1-timer-2026-10-05.csv and runs/s1-timer-2026-10-05.capture

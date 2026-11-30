@@ -1,0 +1,10 @@
+seconds,water_c,state,unit,setpoint,timer
+2.4,40.5,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+7.3,40.5,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+11.7,40.44,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+16.2,40.44,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+20.8,40.34,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+25.7,40.34,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+30.2,40.24,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+34.8,40.24,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"
+42.2,40.24,cook,F,43.9,"{""mode"": ""idle"", ""initial"": 0}"

@@ -1,0 +1,20 @@
+18:42:52 food in; program started
+18:42:57 stage 1 Turbo (125.4 F): setpoint 51.9 confirmed
+19:12:59 stage 1 drop (120 F), bath-timed hold: setpoint 48.9 confirmed
+20:28:36 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:28:49 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:29:02 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:29:16 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:29:29 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:29:42 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:29:55 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:30:08 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:30:21 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:30:34 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:30:48 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:31:01 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:31:14 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:31:27 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:31:40 stage 2 Turbo (137.5 F): setpoint read back '', retrying
+20:31:55 stage 2 Turbo (137.5 F): setpoint 58.6 confirmed
+20:32:15 program stopped (BLE drop ~19:45-20:31; Turbo 58.6 confirmed late by retry at 20:31:55); drop rescheduled

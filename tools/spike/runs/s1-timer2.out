@@ -1,0 +1,121 @@
+clock set to 2026-10-05T20:16:03Z
+       2s  water=22.85  state=cook  setpoint=40  timer={'mode': 'idle', 'initial': 120}
+       6s  water=22.97  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+      10s  water=23.07  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      13s  water=23.19  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      18s  water=23.3  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      22s  water=23.44  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      27s  water=23.59  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      31s  water=23.7  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      35s  water=23.83  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      39s  water=23.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      43s  water=24.08  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      47s  water=24.2  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      50s  water=24.28  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      54s  water=24.38  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      58s  water=24.48  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      62s  water=24.56  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      66s  water=24.66  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      71s  water=24.73  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      75s  water=24.78  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      79s  water=24.83  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      84s  water=24.88  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      88s  water=24.89  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      93s  water=24.93  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+      97s  water=24.95  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     102s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     105s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     110s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     114s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     118s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     123s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     126s  water=24.96  state=cook  setpoint=23  timer={'mode': 'running', 'initial': 120, 'startedAtTimestamp': '2026-10- 5T20:16: 9Z'}
+     130s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     135s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     139s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     142s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     146s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     150s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     155s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     159s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     163s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     167s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     172s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     176s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     180s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     184s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     188s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     191s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     196s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     199s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     203s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     207s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     212s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     215s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     219s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     223s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     226s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     230s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     234s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     237s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     240s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     244s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     246s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     250s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     254s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     257s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     260s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     264s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     269s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     272s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     277s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     280s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     284s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     288s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     292s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     296s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     300s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     305s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     309s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     313s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     318s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     322s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     326s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     330s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     334s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     338s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     343s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     347s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     351s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     354s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     358s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     362s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     366s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     370s  water=24.97  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     374s  water=24.94  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     377s  water=24.94  state=cook  setpoint=23  timer={'mode': 'completed', 'initial': 120}
+     381s  water=24.94  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     385s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     389s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     393s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     396s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     401s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     405s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     410s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     413s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     417s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     421s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     425s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     429s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     433s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     437s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     442s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     445s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     450s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     454s  water=24.92  state=cook  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     458s  water=24.93  state=idle  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     462s  water=24.93  state=idle  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     467s  water=24.93  state=idle  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+     471s  water=24.93  state=idle  setpoint=23  timer={'mode': 'idle', 'initial': 120}
+
+wrote runs/s1-timer2-2026-10-05.csv and runs/s1-timer2-2026-10-05.capture

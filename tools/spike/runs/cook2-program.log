@@ -1,0 +1,4 @@
+14:13:40 food in; program started
+14:13:47 Turbo (preheat setpoint, 138.4 F): setpoint 59.1 confirmed
+15:11:50 drop to target (133 F) at done: setpoint 56.1 confirmed
+15:11:50 program complete; done ~food-in + 0:58; safe-to-eat call at food-in + 3:26 (17:39:40), if water held >= 56.0 C

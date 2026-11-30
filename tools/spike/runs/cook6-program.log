@@ -1,0 +1,7 @@
+19:30:54 program started (food-in 19:30:54)
+20:31:01 stage 1 drop (103 F): setpoint 39.4 confirmed
+21:20:19 stage 2 Turbo (123.6 F): setpoint 50.9 confirmed
+21:59:20 stage 2 drop (120 F): setpoint 48.9 confirmed
+22:48:31 stage 3 Turbo (132.8 F): setpoint 56.0 confirmed
+23:30:33 stage 3 drop (131 F), hold: setpoint 55.0 confirmed
+23:30:33 program complete; cold spot past 130 F at 23:30:18, sear from 23:31:44

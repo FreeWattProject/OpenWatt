@@ -1,0 +1,13 @@
+1-D curves: 21 Bi x 401 β in 8.904981467 s
+bricks: 14157 rows, NaN flags 177
+  brick check Bi=1.16 q=1.000 p=1.000: exact 1.3995/1.6322, table cons 1.39500 late 1.63500
+  brick check Bi=2.50 q=0.656 p=0.406: exact 0.2814/0.5204, table cons 0.280000 late 0.525000
+  brick check Bi=5.39 q=0.250 p=0.125: exact 0.0001/0.0240, table cons 0.00000 late 0.0250000
+  voxel check 2:3:5 Bi=2 N=16: β(θ=.5) voxel 0.3198 vs exact 0.3141; β(.02) 0.5596
+  voxel check 2:3:5 Bi=2 N=24: β(θ=.5) voxel 0.3166 vs exact 0.3141; β(.02) 0.5584
+templates: 768 rows in 172.844631205 s, NaN flags 133
+  breast: cons β 0.100..1.545, late β 0.185..1.870
+  drumstick: cons β 1.190..2.000, late β NaN..NaN
+  ribeye: cons β NaN..NaN, late β 0.005..0.790
+  tbone: cons β NaN..NaN, late β 0.005..0.745
+total 183.496758702 s
